@@ -1,0 +1,124 @@
+# ==========================================
+# Linux Kernel & Out-of-Tree Module Artifacts
+# ==========================================
+*.ko
+*.ko.*
+*.mod
+*.mod.*
+*.o
+*.o.*
+*.a
+*.so
+*.cmd
+*.order
+*.symvers
+*.dwo
+*.su
+*.c.[012]*.*
+*.i
+*.s
+*.ll
+*.bc
+*.gcno
+*.gcda
+*.gcov
+*.lst
+
+# Kbuild temporary directories and metadata
+.tmp_versions/
+.cache.mk
+modules.builtin
+modules.builtin.modinfo
+modules.nsdeps
+Module.markers
+vmlinux*
+System.map
+
+# ==========================================
+# Clangd & Language Server Artifacts
+# ==========================================
+.cache/
+.clangd/
+compile_commands.json
+compile_flags.txt
+
+# ==========================================
+# C / C++ / Userspace Test Binaries & Build Dirs
+# ==========================================
+build/
+out/
+dist/
+*.d
+*.out
+*.elf
+*.bin
+*.hex
+
+# ==========================================
+# Kernel Packaging & Archives
+# ==========================================
+*.tar
+*.tar.*
+*.gz
+*.bz2
+*.xz
+*.deb
+*.rpm
+*.cpio
+
+# ==========================================
+# Debugging, Profiling & Static Analysis
+# ==========================================
+core
+core.*
+vgcore.*
+*.perf
+perf.data*
+gmon.out
+*.plist
+
+# ==========================================
+# Patches & Diffs
+# ==========================================
+*.orig
+*.rej
+*.patch
+*.diff
+*~
+
+# ==========================================
+# Editors & IDEs
+# ==========================================
+# Vim / Neovim
+*.swp
+*.swo
+*.swn
+Session.vim
+tags
+TAGS
+cscope.*
+ncscope.*
+GPATH
+GRTAGS
+GTAGS
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Emacs
+\#*\#
+.\#*
+
+# JetBrains (CLion)
+.idea/
+cmake-build-*/
+
+# ==========================================
+# OS-Specific Files
+# ==========================================
+.DS_Store
+Thumbs.db
